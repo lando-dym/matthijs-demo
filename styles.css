@@ -1,10 +1,10 @@
 :root {
-    --bg: #08121f;
-    --bg-deep: #050b14;
+    --bg: #0e1d31;
+    --bg-deep: #0a1626;
     --ink: #f5f1e8;
     --ink-soft: rgba(245, 241, 232, 0.78);
-    --muted: rgba(225, 232, 244, 0.55);
-    --muted-2: rgba(225, 232, 244, 0.4);
+    --muted: rgba(232, 238, 250, 0.72);
+    --muted-2: rgba(232, 238, 250, 0.55);
     --line: rgba(255, 255, 255, 0.1);
     --line-strong: rgba(255, 255, 255, 0.18);
     --glass: rgba(137, 158, 190, 0.1);
@@ -36,12 +36,12 @@
 
 html[data-theme="bright"] {
     color-scheme: light;
-    --bg: #e9e2d7;
-    --bg-deep: #f2ede4;
+    --bg: #f5f0e7;
+    --bg-deep: #fcf9f3;
     --ink: #14202c;
     --ink-soft: rgba(20, 32, 44, 0.82);
-    --muted: rgba(31, 49, 66, 0.6);
-    --muted-2: rgba(31, 49, 66, 0.42);
+    --muted: rgba(31, 49, 66, 0.78);
+    --muted-2: rgba(31, 49, 66, 0.6);
     --line: rgba(24, 44, 66, 0.12);
     --line-strong: rgba(24, 44, 66, 0.2);
     --glass: rgba(255, 255, 255, 0.4);
