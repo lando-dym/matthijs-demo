@@ -192,8 +192,8 @@ html[data-grain="off"] .scene__grain { opacity: 0; }
     box-shadow: inset 0 1px 0 var(--glass-highlight);
 }
 .icon-button:hover { background: var(--glass-strong); }
-#themeToggle { width: 1.9rem; height: 1.9rem; flex: 0 0 auto; }
-#themeToggle .icon { width: 0.85rem; height: 0.85rem; }
+#themeToggle { width: 1.9rem; height: 1.9rem; flex: 0 0 auto; padding: 0; overflow: hidden; }
+#themeToggle > svg.icon { width: 14px !important; height: 14px !important; max-width: 14px; max-height: 14px; flex: none; }
 .icon--sun { display: none; }
 html[data-theme="bright"] .icon--sun { display: block; }
 html[data-theme="bright"] .icon--moon { display: none; }
