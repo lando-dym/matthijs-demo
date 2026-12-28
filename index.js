@@ -21,6 +21,15 @@
       pinned: true
     },
     {
+      name: "Chill Bro",
+      category: "experiments",
+      categoryLabel: "Experiments",
+      url: "https://lando-dym.github.io/chill-bro/",
+      domain: "lando-dym.github.io",
+      description: "A relaxing corner with easy games and slow breathing. No stress.",
+      pinned: true
+    },
+    {
       name: "Low Tide",
       category: "experiments",
       categoryLabel: "Experiments",
