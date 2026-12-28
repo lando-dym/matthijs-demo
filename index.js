@@ -3,21 +3,21 @@
 
   const WEBSITES = [
     {
-      name: "Atlas Studio",
-      category: "projects",
-      categoryLabel: "Projects",
-      url: "https://example.com/atlas-studio",
-      domain: "example.com",
-      description: "Identity, web, and art direction for small brands with big ideas.",
+      name: "QWERTY History",
+      category: "writing",
+      categoryLabel: "Writing",
+      url: "https://lando-dym.github.io/website-demo/",
+      domain: "lando-dym.github.io",
+      description: "The history of the QWERTY keyboard, from early typewriters to today.",
       pinned: true
     },
     {
-      name: "Field Notes",
-      category: "writing",
-      categoryLabel: "Writing",
-      url: "https://example.com/field-notes",
-      domain: "example.com",
-      description: "Essays on design, attention, and making things at a human pace.",
+      name: "My Notes",
+      category: "experiments",
+      categoryLabel: "Experiments",
+      url: "https://lando-dym.github.io/tester-1/",
+      domain: "lando-dym.github.io",
+      description: "A simple browser-based note app. Notes live in your browser.",
       pinned: true
     },
     {
